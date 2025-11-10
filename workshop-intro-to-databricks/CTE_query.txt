@@ -66,4 +66,4 @@ pickup_neighborhood,
 dropoff_borough,
 dropoff_neighborhood
 order by trip_date) as last_month_trips
-from trips_agg
+from trips_agg;
